@@ -1,7 +1,6 @@
 
 
 ## Gerenciamento e Controle
-* [Processo de Desenvolvimento](Processo-de-Desenvolvimento)
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
 * [Relatório Final do Projeto](Relatorio)
 
