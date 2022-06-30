@@ -2,7 +2,7 @@
 
 ## Gerenciamento e Controle
 * [Ambiente de Desenvolvimento](Ambiente-de-Desenvolvimento)
-* [Relatório Final do Projeto](Relatorio)
+* [Relatório Final do Projeto](https://github.com/rangelmuniz/AppAud5s_PrjIntIII_ADS/blob/main/Docs/Projeto%20Integrador%20III%20appAud5s.pdf)
 
 ## Elicitação de Requisitos
 * [Lista de Requisitos Funcionais]
