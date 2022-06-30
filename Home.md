@@ -11,8 +11,6 @@
 
 
 ## Diagramas
+* [Diagramas UML](https://github.com/rangelmuniz/AppAud5s_PrjIntIII_ADS/tree/main/Docs/Diagramas)
 
-* [Atributos de Qualidade](https://docs.google.com/document/d/1VUQTDGQkqDinC23n6F4msGoFAUTm1czxsJgTH1_qThw/edit)
-* [Diagramas UML](https://github.com/plinio/matchDog/tree/master/docs/diagramas)
-* [Protótipos de tela](https://github.com/plinio/matchDog/tree/master/docs/prototipos/telas_img)
 
