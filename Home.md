@@ -6,7 +6,7 @@
 
 ## Elicitação de Requisitos
 * [Lista de Requisitos Funcionais](https://github.com/rangelmuniz/AppAud5s_PrjIntIII_ADS/blob/main/Docs/Requisitos%20Funcionais.pdf)
-* [User Story]
+* [User Story](User-Story)
 
 
 ## Diagramas
